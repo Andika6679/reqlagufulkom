@@ -12,6 +12,6 @@ window.APP_CONFIG = {
   // Batasi kunci ini ke domain situs kamu, lihat README.
   youtubeApiKey: '',
 
-  maxPerPerson: 3, // lagu aktif per orang
+  maxPerPerson: 10, // lagu aktif per orang
   maxQueue: 50,    // panjang antrian maksimal
 };
